@@ -56,6 +56,7 @@ audit process tracking | successes | this audit policy presents a more detailed 
 <!--EndFragment-->
 </body>
 </html>
+
 # ADDS
 <html>
 <body>
@@ -81,6 +82,7 @@ default HTTP server firewall rules | enabled | these rules will be enabled at th
 <!--EndFragment-->
 </body>
 </html>
+
 # HTTPS (IIS)
 <html>
 <body>
@@ -93,6 +95,7 @@ default HTTPS server firewall rules | enabled | these rules will be enabled at t
 <!--EndFragment-->
 </body>
 </html>
+
 # RDP
 <html>
 <body>
@@ -108,6 +111,7 @@ set client connection encryption level | high level | a high level of encryption
 <!--EndFragment-->
 </body>
 </html>
+
 # SMB
 <html>
 <body>
@@ -120,6 +124,7 @@ subset of default SMB server firewall rules | enabled | these rules will be enab
 <!--EndFragment-->
 </body>
 </html>
+
 # WinRM (http)
 <html>
 <body>
@@ -138,6 +143,7 @@ allow remote shell access | enabled | this setting is required in order for winr
 <!--EndFragment-->
 </body>
 </html>
+
 # Tools
 System administration tools are desirable to have on both corporate servers and employee workstations. The Tools GPO distributes the tools.zip file to all domain controllers and clients. You can compile any tools you want into a tools.zip file in the SharingIsCaring folder and it will be pulled down by every client in the domain. In addition to a tools.zip file, the Tools GPO will also attempt to install sysmon on all domain clients. Although Sysmon is not included in this project, it can be added to the SharingIsCaring folder. Here are some examples of programs that could be distributed in the tools.zip file via the Tools GPO:
 
@@ -152,6 +158,7 @@ System administration tools are desirable to have on both corporate servers and 
 [Process Hacker](https://processhacker.sourceforge.io/)
 [Hallows Hunter](https://github.com/hasherezade/hollows_hunter)
 [Bluespawn](https://github.com/ION28/BLUESPAWN)
+
 # Events
 The Events GPO schedules tasks on domain clients. The Events GPO is responsible for installing [Sysmon](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon) on each member of the domain.
 # PowerShellLogging
