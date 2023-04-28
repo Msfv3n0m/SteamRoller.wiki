@@ -1,7 +1,7 @@
-# Managing GPO Documentation
-For contributors, if anyone forks this repo and wants to change the GPOs, I recommend copying the table from the preview and pasting it into a spreadsheet. Then, when you're done editing it in excel/google, copy the cells from the spreadsheet and paste it into the markdown page (replacing the old one).
+# Deprecated GPOs
+Here is a list of the old GPO configurations for this project. I am not promising that these are accurate, but each of them has a single line of logic that pertains to why it would be used. Although I will be discontinuing this part of the documentation, I don't want to take it down because I believe it still has value
 
-# General
+## General
 <html>
 <body>
 <!--StartFragment-->
@@ -70,7 +70,7 @@ default ADDS server firewall rules | enabled | these rules will be enabled at th
 </body>
 </html>
 
-# HTTP (IIS)
+## HTTP (IIS)
 <html>
 <body>
 <!--StartFragment-->
@@ -83,7 +83,7 @@ default HTTP server firewall rules | enabled | these rules will be enabled at th
 </body>
 </html>
 
-# HTTPS (IIS)
+## HTTPS (IIS)
 <html>
 <body>
 <!--StartFragment-->
@@ -96,7 +96,7 @@ default HTTPS server firewall rules | enabled | these rules will be enabled at t
 </body>
 </html>
 
-# RDP
+## RDP
 <html>
 <body>
 <!--StartFragment-->
@@ -112,7 +112,7 @@ set client connection encryption level | high level | a high level of encryption
 </body>
 </html>
 
-# SMB
+## SMB
 <html>
 <body>
 <!--StartFragment-->
@@ -125,7 +125,7 @@ subset of default SMB server firewall rules | enabled | these rules will be enab
 </body>
 </html>
 
-# WinRM (http)
+## WinRM (http)
 <html>
 <body>
 <!--StartFragment-->
@@ -144,7 +144,7 @@ allow remote shell access | enabled | this setting is required in order for winr
 </body>
 </html>
 
-# Tools
+## Tools
 System administration tools are desirable to have on both corporate servers and employee workstations. The Tools GPO distributes the tools.zip file to all domain controllers and clients. You can compile any tools you want into a tools.zip file in the SharingIsCaring folder and it will be pulled down by every client in the domain. In addition to a tools.zip file, the Tools GPO will also attempt to install sysmon on all domain clients. Although Sysmon is not included in this project, it can be added to the SharingIsCaring folder. Here are some examples of programs that could be distributed in the tools.zip file via the Tools GPO:
 
 [Sysinternals Suite](https://learn.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite)
@@ -159,9 +159,10 @@ System administration tools are desirable to have on both corporate servers and 
 [Hallows Hunter](https://github.com/hasherezade/hollows_hunter)
 [Bluespawn](https://github.com/ION28/BLUESPAWN)
 
-# Events
+## Events
 The Events GPO schedules tasks on domain clients. The Events GPO is responsible for installing [Sysmon](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon) on each member of the domain.
-# PowerShellLogging
+
+## PowerShellLogging
 The PowerShellLogging GPO enables PowerShell script block logging and PowerShell transcription. The following are settings that are enforced in the PowerShellLogging GPO:
 <html>
 <body>
