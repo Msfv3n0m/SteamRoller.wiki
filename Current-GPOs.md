@@ -1,4 +1,4 @@
-For future modifications, use the pod edit mode for GPOs: <br>
+Here are the currently enforced GPO configurations: <br>
 [ADDS (LDAP)](https://msfv3n0m.github.io/SteamRoller/ADDS%20(LDAP).html) <br>
 [Events](https://msfv3n0m.github.io/SteamRoller/Events.html) <br>
 [General](https://msfv3n0m.github.io/SteamRoller/General.html) <br>
