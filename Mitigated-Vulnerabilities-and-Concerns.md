@@ -1,1 +1,7 @@
-...
+- Storing the LAN Manager Hash
+- Password policy
+- SMB Signing
+- LDAP Signing
+- Kerberoasting
+- Print nightmare
+- LLMNR
