@@ -5,3 +5,7 @@
 - Kerberoasting
 - Print nightmare
 - LLMNR
+- Local Default Credentials Change
+- Domain Default Credentials Change
+- Firewall Configuration
+- Enumeration of Accounts on Domain Joined Computers
